@@ -1,0 +1,42 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dylib
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.codex_tmp/
+.venv/
+venv/
+build/
+dist/
+outputs/
+/benchmarks/results/
+/evg/
+checkpoints/
+/models/
+*.mp4
+!asserts/*.mp4
+*.safetensors
+*.ckpt
+
+!asserts/visualization/videos/*.mp4
+
+# Experimental results belong on experiment branches.
+/results/
+
+# Local backups
+*.bak
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+*.bak
+.env
+.env.*
+!.env.example
+*.pem
+*.key
